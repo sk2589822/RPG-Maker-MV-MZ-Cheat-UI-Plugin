@@ -1,5 +1,6 @@
 {
-  "saveCurrentLocation": { "shortcut": "l" },
+  "toggleCheatModalToSaveLocationComponent": { "shortcut": "l" },
+  "saveCurrentLocation": { "shortcut": "ctrl l" },
   "openSaveScene": { "shortcut": "[" },
   "openLoadScene": { "shortcut": "]" },
   "enemyWound": { "shortcut": "alt s" },
